@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Universities</title>
+
+    <style>
+        body {
+        
+            
+        }
+
+        .box {
+            
+           border: 3px solid #2471a3;
+        }
+
+        .content {
+            display: flex;
+        }
+        .universities {
+            font-size: 20px;
+        }
+        .universities a {
+            color: #1a5276;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .universities a:hover {
+            color: #e67e22;
+        }
+        table {
+        
+            border-collapse: collapse;
+        }
+        td {
+        
+            border: 2px solid #2471a3;
+            width: 35px;
+            height: 35px;
+            text-align: center;
+            background-color: #d6eaf8;
+        }
+        td:first-child {
+            background-color: #5dade2;
+        }
+        .submit {
+            text-align: right;
+            margin-top: 30px;
+            margin-right: 80px;
+        }
+        button { padding: 10px 30px;
+            background-color: #27ae60;
+            color: white;
+        }
+        button:hover {
+            background-color: #1e8449;
+        }
+    </style>
+</head>
+
+<body>
+ <div class="box">
+ <div class="content">
+ <div class="universities">
+ <ol>
+ <li>
+ <a href="https://www.khazar.org/" target="_blank">
+ Khazar
+ </a>
+ </li>
+ <li>
+  <a href="https://www.beu.edu.az/" target="_blank">
+  BEU
+   </a>
+  </li>
+
+  <li>
+<a href="https://bsu.edu.az/" target="_blank">
+ BSU
+</a>
+ </li>
+ </ol>
+ </div>
+
+  <table>
+  <tr>
+                    <td>1</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </table>
+
+        </div>
+
+        <div class="submit">
+            <a href="https://www.khazar.org/" target="_blank">
+                <button>Submit</button>
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
